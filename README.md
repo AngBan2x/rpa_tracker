@@ -14,9 +14,9 @@ RPA Tracker es un bot de automatización que procesa archivos de solicitudes alm
 
 ```
 ┌─────────────┐     ┌─────────────┐     ┌─────────────┐     ┌────────────────┐     ┌─────────────┐
-│  Tracker    │────▶│  Readers    │────▶│  Services   │────▶│  Submitter     │────▶│  Reporter   │
-│ (set diff)  │     │(Strategy+   │     │(validate,   │     │(Playwright)   │     │(Loguru +    │
-│             │     │ Factory)    │     │ dedup,     │     │               │     │ CSV)        │
+│  Tracker    │───> │  Readers    │────>│  Services   │───> │  Submitter     │────>│  Reporter   │
+│ (set diff)  │     │ (Strategy+  │     │(validate,   │     │  (Playwright)  │     │(Loguru +    │
+│             │     │ Factory)    │     │ dedup,      │     │                │     │ CSV)        │
 └─────────────┘     └─────────────┘     │ classify)   │     └────────────────┘     └─────────────┘
                                         └─────────────┘
 ```
