@@ -1,0 +1,27 @@
+[project]
+name = "rpa-tracker"
+version = "1.0.0"
+description = "RPA Bot para procesamiento de solicitudes"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "pydantic>=2.0",
+    "pydantic[email]>=2.0",
+    "python-dotenv>=1.0",
+    "loguru>=0.7",
+    "playwright>=1.62.0",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.1.1",
+    "pytest-mock>=3.15.1",
+]
+
+[tool.pdm]
+scripts = { run = "python -m rpa_tracker.main", test = "pytest tests/test_bot.py -v" }
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"

@@ -1,0 +1,140 @@
+2026-08-04 18:44:43 | INFO     | No hay archivos pendientes por procesar.
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      0
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | Archivos pendientes: 1
+2026-08-04 18:44:43 | INFO     | Archivos pendientes: 1
+2026-08-04 18:44:43 | INFO     | Procesando: valido.csv
+2026-08-04 18:44:43 | INFO     | Procesando: valido.csv
+2026-08-04 18:44:43 | INFO     |   Validación: 1 válidos, 0 errores
+2026-08-04 18:44:43 | INFO     |   Validación: 1 válidos, 0 errores
+2026-08-04 18:44:43 | INFO     |   Clasificación: 1 tipo(s)
+2026-08-04 18:44:43 | INFO     |   Clasificación: 1 tipo(s)
+2026-08-04 18:44:43 | INFO     |   Envíos: 1 OK, 0 fallidos
+2026-08-04 18:44:43 | INFO     |   Envíos: 1 OK, 0 fallidos
+2026-08-04 18:44:43 | INFO     | Resultados guardados en: C:\Users\merzamac\AppData\Local\Temp\tmpnliyu4lk\resultado_valido.csv
+2026-08-04 18:44:43 | INFO     | Resultados guardados en: C:\Users\merzamac\AppData\Local\Temp\tmpnliyu4lk\resultado_valido.csv
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | RESUMEN: valido.csv
+2026-08-04 18:44:43 | INFO     | RESUMEN: valido.csv
+2026-08-04 18:44:43 | INFO     |   Total filas leídas:    1
+2026-08-04 18:44:43 | INFO     |   Total filas leídas:    1
+2026-08-04 18:44:43 | INFO     |   Válidas:               1
+2026-08-04 18:44:43 | INFO     |   Válidas:               1
+2026-08-04 18:44:43 | INFO     |   Duplicados:            0
+2026-08-04 18:44:43 | INFO     |   Duplicados:            0
+2026-08-04 18:44:43 | INFO     |   Errores validación:    0
+2026-08-04 18:44:43 | INFO     |   Errores validación:    0
+2026-08-04 18:44:43 | INFO     |   Envíos exitosos:       1
+2026-08-04 18:44:43 | INFO     |   Envíos exitosos:       1
+2026-08-04 18:44:43 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:44:43 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      1
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      1
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   1
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   1
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | Archivos pendientes: 1
+2026-08-04 18:44:43 | INFO     | Archivos pendientes: 1
+2026-08-04 18:44:43 | INFO     | Archivos pendientes: 1
+2026-08-04 18:44:43 | INFO     | Procesando: valido.csv
+2026-08-04 18:44:43 | INFO     | Procesando: valido.csv
+2026-08-04 18:44:43 | INFO     | Procesando: valido.csv
+2026-08-04 18:44:43 | INFO     |   Validación: 1 válidos, 0 errores
+2026-08-04 18:44:43 | INFO     |   Validación: 1 válidos, 0 errores
+2026-08-04 18:44:43 | INFO     |   Validación: 1 válidos, 0 errores
+2026-08-04 18:44:43 | INFO     |   Clasificación: 1 tipo(s)
+2026-08-04 18:44:43 | INFO     |   Clasificación: 1 tipo(s)
+2026-08-04 18:44:43 | INFO     |   Clasificación: 1 tipo(s)
+2026-08-04 18:44:43 | INFO     |   Envíos: 1 OK, 0 fallidos
+2026-08-04 18:44:43 | INFO     |   Envíos: 1 OK, 0 fallidos
+2026-08-04 18:44:43 | INFO     |   Envíos: 1 OK, 0 fallidos
+2026-08-04 18:44:43 | INFO     | Resultados guardados en: C:\Users\merzamac\AppData\Local\Temp\tmpr0zlxtt3\resultado_valido.csv
+2026-08-04 18:44:43 | INFO     | Resultados guardados en: C:\Users\merzamac\AppData\Local\Temp\tmpr0zlxtt3\resultado_valido.csv
+2026-08-04 18:44:43 | INFO     | Resultados guardados en: C:\Users\merzamac\AppData\Local\Temp\tmpr0zlxtt3\resultado_valido.csv
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | RESUMEN: valido.csv
+2026-08-04 18:44:43 | INFO     | RESUMEN: valido.csv
+2026-08-04 18:44:43 | INFO     | RESUMEN: valido.csv
+2026-08-04 18:44:43 | INFO     |   Total filas leídas:    1
+2026-08-04 18:44:43 | INFO     |   Total filas leídas:    1
+2026-08-04 18:44:43 | INFO     |   Total filas leídas:    1
+2026-08-04 18:44:43 | INFO     |   Válidas:               1
+2026-08-04 18:44:43 | INFO     |   Válidas:               1
+2026-08-04 18:44:43 | INFO     |   Válidas:               1
+2026-08-04 18:44:43 | INFO     |   Duplicados:            0
+2026-08-04 18:44:43 | INFO     |   Duplicados:            0
+2026-08-04 18:44:43 | INFO     |   Duplicados:            0
+2026-08-04 18:44:43 | INFO     |   Errores validación:    0
+2026-08-04 18:44:43 | INFO     |   Errores validación:    0
+2026-08-04 18:44:43 | INFO     |   Errores validación:    0
+2026-08-04 18:44:43 | INFO     |   Envíos exitosos:       1
+2026-08-04 18:44:43 | INFO     |   Envíos exitosos:       1
+2026-08-04 18:44:43 | INFO     |   Envíos exitosos:       1
+2026-08-04 18:44:43 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:44:43 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:44:43 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      1
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      1
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      1
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   1
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   1
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   1
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | No hay archivos pendientes por procesar.
+2026-08-04 18:44:43 | INFO     | No hay archivos pendientes por procesar.
+2026-08-04 18:44:43 | INFO     | No hay archivos pendientes por procesar.
+2026-08-04 18:44:43 | INFO     | No hay archivos pendientes por procesar.
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      0
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      0
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      0
+2026-08-04 18:44:43 | INFO     |   Archivos totales:      0
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   0
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   0
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   0
+2026-08-04 18:44:43 | INFO     |   Archivos procesados:   0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================
+2026-08-04 18:44:43 | INFO     | ==================================================

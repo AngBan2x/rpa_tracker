@@ -1,0 +1,35 @@
+2026-08-04 18:50:09 | INFO     | Archivos pendientes: 2
+2026-08-04 18:50:09 | INFO     | Procesando: solicitudes_prueba.csv
+2026-08-04 18:50:09 | INFO     |   Validación: 20 válidos, 0 errores
+2026-08-04 18:50:09 | INFO     |   Clasificación: 4 tipo(s)
+2026-08-04 18:50:09 | INFO     |   Envíos: 20 OK, 0 fallidos
+2026-08-04 18:50:09 | INFO     | Resultados guardados en: data\output\resultado_solicitudes_prueba.csv
+2026-08-04 18:50:09 | INFO     | ==================================================
+2026-08-04 18:50:09 | INFO     | RESUMEN: solicitudes_prueba.csv
+2026-08-04 18:50:09 | INFO     |   Total filas leídas:    20
+2026-08-04 18:50:09 | INFO     |   Válidas:               20
+2026-08-04 18:50:09 | INFO     |   Duplicados:            0
+2026-08-04 18:50:09 | INFO     |   Errores validación:    0
+2026-08-04 18:50:09 | INFO     |   Envíos exitosos:       20
+2026-08-04 18:50:09 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:50:09 | INFO     | ==================================================
+2026-08-04 18:50:09 | INFO     | Procesando: solicitudes_prueba.xlsx
+2026-08-04 18:50:09 | INFO     |   Validación: 20 válidos, 0 errores
+2026-08-04 18:50:09 | INFO     |   Clasificación: 4 tipo(s)
+2026-08-04 18:50:09 | INFO     |   Envíos: 20 OK, 0 fallidos
+2026-08-04 18:50:09 | INFO     | Resultados guardados en: data\output\resultado_solicitudes_prueba.csv
+2026-08-04 18:50:09 | INFO     | ==================================================
+2026-08-04 18:50:09 | INFO     | RESUMEN: solicitudes_prueba.xlsx
+2026-08-04 18:50:09 | INFO     |   Total filas leídas:    20
+2026-08-04 18:50:09 | INFO     |   Válidas:               20
+2026-08-04 18:50:09 | INFO     |   Duplicados:            0
+2026-08-04 18:50:09 | INFO     |   Errores validación:    0
+2026-08-04 18:50:09 | INFO     |   Envíos exitosos:       20
+2026-08-04 18:50:09 | INFO     |   Envíos fallidos:       0
+2026-08-04 18:50:09 | INFO     | ==================================================
+2026-08-04 18:50:09 | INFO     | ==================================================
+2026-08-04 18:50:09 | INFO     | RESUMEN GLOBAL DE EJECUCIÓN
+2026-08-04 18:50:09 | INFO     |   Archivos totales:      2
+2026-08-04 18:50:09 | INFO     |   Archivos procesados:   2
+2026-08-04 18:50:09 | INFO     |   Archivos omitidos:     0
+2026-08-04 18:50:09 | INFO     | ==================================================
