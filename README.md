@@ -43,7 +43,8 @@ rpa_tracker/
 │   ├── reporter.py             # Loguru setup, guardar_resultados, resúmenes
 │   ├── utils.py                # output_filename (sufijo fecha de input)
 │   ├── orchestrator.py         # Pipeline completo
-│   └── main.py                 # Entrypoint
+│   ├── main.py                 # Entrypoint
+│   └── generate_test_data.py   # Generador de datos de prueba
 ├── tests/
 │   └── test_bot.py             # 17 tests unitarios/integración
 ├── pyproject.toml              # Configuración PDM
@@ -131,6 +132,42 @@ chmod +x run.sh
 pdm run pytest tests/test_bot.py -v
 ```
 
+## Generador de Datos de Prueba
+
+Genera archivos CSV/XLSX válidos con estructura de directorios por fecha:
+
+```bash
+# Básico: 5 archivos x 20 filas (CSV + XLSX) en input/ con fecha de hoy
+pdm run python -m rpa_tracker.generate_test_data --count 5 --rows 20
+
+# Solo CSV con casos edge (inválidos, duplicados, fechas malformadas)
+pdm run python -m rpa_tracker.generate_test_data --format csv --scenarios --count 3
+
+# Limpiar input/ antes de generar 10 archivos
+pdm run python -m rpa_tracker.generate_test_data --clean --count 10
+
+# Fecha específica y seed reproducible
+pdm run python -m rpa_tracker.generate_test_data --date 2028/01/15 --seed 42
+```
+
+**Opciones disponibles:**
+- `-c, --count`: Número de archivos (default: 5)
+- `-r, --rows`: Filas por archivo (default: 20)
+- `-d, --date`: Fecha objetivo YYYY/MM/DD (default: hoy)
+- `-f, --format`: `csv`, `xlsx` o `both` (default: both)
+- `-s, --scenarios`: Incluye casos edge (campos faltantes, emails inválidos, fechas malformadas, enums inválidos, emails duplicados)
+- `--clean`: Elimina `input/` antes de generar
+- `-o, --output-dir`: Directorio base (default: input/)
+- `--seed`: Semilla para reproducibilidad
+
+**Casos edge con `--scenarios`:**
+- Filas con campos obligatorios vacíos
+- Emails con formato inválido
+- Fechas en formato incorrecto (DD/MM/YYYY en lugar de YYYY/MM/DD)
+- Valores inválidos en `prioridad` (ej: "urgente") y `estado` (ej: "cancelada")
+- Emails duplicados entre filas
+- Archivos vacíos
+
 ## Formato de Entrada
 
 Los archivos CSV/XLSX deben contener **exactamente 13 columnas** (orden indistinto):
@@ -199,4 +236,4 @@ MIT License - Ver [LICENSE](LICENSE) para detalles.
 ---
 
 **Autor**: Angel Bandres  
-**Versión**: 1.0.0
+**Versión**: 1.1.0
